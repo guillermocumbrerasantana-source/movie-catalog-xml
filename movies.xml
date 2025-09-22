@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog SYSTEM "movies.dtd">
+<catalog>
+    <movie id="m1">
+        <title>Inception</title>
+        <director>Christopher Nolan</director>
+        <year>2010</year>
+        <genre>Science Fiction</genre>
+    </movie>
+
+    <movie id="m2">
+        <title>The Matrix</title>
+        <director>Lana Wachowski and Lilly Wachowski</director>
+        <year>1999</year>
+        <genre>Action, Science Fiction</genre>
+    </movie>
+
+    <movie id="m3">
+        <title>Interstellar</title>
+        <director>Christopher Nolan</director>
+        <year>2014</year>
+        <genre>Science Fiction</genre>
+    </movie>
+</catalog>
